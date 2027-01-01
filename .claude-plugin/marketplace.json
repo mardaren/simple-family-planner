@@ -1,0 +1,12 @@
+{
+  "name": "simple-family-planner",
+  "description": "A family planner that lives in a chat and one shared Google Sheet",
+  "owner": { "name": "simple-family-planner contributors" },
+  "plugins": [
+    {
+      "name": "simple-family-planner",
+      "source": "./",
+      "description": "Chores, dinners, shopping, bills and dates for a family"
+    }
+  ]
+}

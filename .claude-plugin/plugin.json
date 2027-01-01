@@ -1,0 +1,7 @@
+{
+  "name": "simple-family-planner",
+  "displayName": "Simple Family Planner",
+  "version": "0.1.0",
+  "description": "Plan chores, dinners, shopping, bills and dates by chatting. The plan is kept in a Google Sheet and a Google Calendar that your family shares.",
+  "author": { "name": "simple-family-planner contributors" }
+}
