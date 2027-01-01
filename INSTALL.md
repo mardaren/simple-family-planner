@@ -22,7 +22,7 @@ Each person can use Claude or ChatGPT. Both work on the same Google Sheet and th
 ### On a computer
 
 1. Open claude.ai or the Claude desktop app. In **Settings > Capabilities**, switch on **Code execution and file creation**.
-2. Open **Plugins**, then **Add > Add marketplace**, and enter the address of this repository.
+2. Open **Plugins**, then **Add > Add marketplace**, and enter `mardaren/simple-family-planner`, which is the repository at https://github.com/mardaren/simple-family-planner.
 3. Select the family planner and add it. Switch on **Sync automatically** for the marketplace, so new rules arrive by themselves.
 4. Open **Connectors** and connect **Google Drive**, **Google Sheets** and **Google Calendar**.
 
